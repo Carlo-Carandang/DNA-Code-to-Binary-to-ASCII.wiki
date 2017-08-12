@@ -56,5 +56,5 @@ for j in range(7):
     
 # Looking at printout shows the message from God in frameshift #3
 ```
-When I run this code, the following is the output. As you can see, the message from God is in frameshift #3:
+When I run this code, the following is the [output](https://github.com/Carlo-Carandang/DNA-Code-to-Binary-to-ASCII/blob/master/decoder_output.html). As you can see, the message from God is in frameshift #3.
 
