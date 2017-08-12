@@ -13,9 +13,11 @@ Can you find the message?
 * Convert DNA code to binary, then to ASCII, and analyze to find the message from God!
 * Frameshifts can occur
 
+## .seq File
 The message is a .seq file, which contains the DNA code. The file name of this message is [id100228968.seq](https://github.com/Carlo-Carandang/DNA-Code-to-Binary-to-ASCII/blob/master/id100228968.seq).
 
-So here is my Python 3 source code to solve this problem:
+## Source Code
+So here is my Python 3 source code to solve this problem. I utilize the SeqIO library from BioPython, which is a powerful library for bioinformatics researchers:
 
 ```python3
 # Importing the libraries
@@ -64,4 +66,5 @@ for j in range(7):
     
 # Looking at printout shows the message from God in frameshift #3
 ```
+## Output
 When I run this code, the following is the [output](https://github.com/Carlo-Carandang/DNA-Code-to-Binary-to-ASCII/blob/master/decoder_output.html). As you can see, the message from God is in frameshift #3.
