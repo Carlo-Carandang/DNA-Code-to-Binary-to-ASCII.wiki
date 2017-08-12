@@ -14,7 +14,16 @@ Can you find the message?
 * Frameshifts can occur
 
 ## .seq File
-The message is a .seq file, which contains the DNA code. The file name of this message is [id100228968.seq](https://github.com/Carlo-Carandang/DNA-Code-to-Binary-to-ASCII/blob/master/id100228968.seq).
+The message is a .seq file, which contains the DNA code. The file name of this message is [id100228968.seq](https://github.com/Carlo-Carandang/DNA-Code-to-Binary-to-ASCII/blob/master/id100228968.seq). Here is a sample of the DNA code:
+
+>100228968 <unknown description>
+ACCTCCGAAGATAGCCCTATAGACGTCCGTACTCGTAAACCGCTCAGCCAAGGTGGGCGT
+ACAGAAAAGGTCTCTTACACCCTGGATCAGCTGCCTTCGTCGGCTCACCGGAATTCTCAG
+CGGCGCCGAGGGAAGGGCCGCCGCCTTACACCAAGTTTGCGGTCTGATAAAGACACCTTA
+AAAGCTAGGAATCGGGTATTTTCTATACGGAAGATTTTTTATAAACGGCCAACCTCGGGG
+ATTTTACCAAGAGCTCTTACTCAACGCAGCCGGAGTTTCTGCCCCGTTTGAATAAGGGCC
+AAGGTCACCTCGTCCGATTACGTGAAAGCAGACAAAGCCTACCGGCGTCGAATTATTAGC
+CCGCCTTTTACGCAAGTGCTTTTAGCTCCGTGTGATATAAGCCGAAGATCCTTAGTTTCC...
 
 ## Source Code
 So here is my Python 3 source code to solve this problem. I utilize the SeqIO library from BioPython, which is a powerful library for bioinformatics researchers:
@@ -86,11 +95,11 @@ Number of features: 0
 
 Seq('ACCTCCGAAGATAGCCCTATAGACGTCCGTACTCGTAAACCGCTCAGCCAAGGT...TTT', SingleLetterAlphabet())
 
-### Here is the conversion of the DNA code to binary:
+### Here is a sample of the conversion of the DNA code to binary:
 
 ['0', '0', '0', '1', '0', '0', '1', '0', '0', '1', '0', '1', '0', '1', '0', '0', '0', '1', '0', '1', '0', '1', '0', '0', '1', '1', '0', '0', '1', '1', '0', '0', '1', '0', '1', '1', '0', '0', '0', '0', '0', '1', '0', '1', '0', '0', '1',...
 
-### Here is the concatenation of elements of the list, into one array
+### Here is a sample of the concatenation of the elements of the list, into one array:
 
 000100100101010001010100110011001011000001010010000111111011000100001110101100000011101001011001101101101000011001101001011010010111001110010010011000000011111011101101000100000...
 
